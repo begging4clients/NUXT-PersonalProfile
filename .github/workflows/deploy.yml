@@ -1,3 +1,4 @@
+
 name: Deploy Nuxt to GitHub Pages
 
 on:
@@ -37,7 +38,7 @@ jobs:
         run: npm ci
 
       - name: Generate static website
-        run: npm run generate
+        run: NUXT_APP_BASE_URL=/NUXT-PersonalProfile/ npx nuxt build --preset github_pages
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
