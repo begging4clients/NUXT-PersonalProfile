@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Black & white "bio card" zine theme */
+@theme {
+  --font-hand: "Gaegu", "Comic Sans MS", cursive;
+  --font-head: "Poppins", system-ui, sans-serif;
+  --color-ink: #111111;
+  --color-paper: #ffffff;
+  --color-smoke-100: #efefef;
+  --color-smoke-200: #e0e0e0;
+  --color-smoke-300: #c9c9c9;
+  --color-smoke-500: #8a8a8a;
+}
+
+body {
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  color: var(--color-ink);
+  background: var(--color-paper);
+}
+
+.title-xl {
+  font-family: var(--font-head);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.tag {
+  display: inline-block;
+  background: var(--color-smoke-200);
+  border-radius: 0.35rem;
+  padding: 0 0.6rem;
+}
+
+.underline-label {
+  display: inline-block;
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-ink);
+  padding-right: 4rem;
+}
+
+.bar-head { background: var(--color-smoke-300); padding: 0.4rem 1rem; font-weight: 700; }
+.bar-body { background: var(--color-smoke-100); padding: 0.75rem 1rem; }
